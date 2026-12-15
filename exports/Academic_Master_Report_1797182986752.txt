@@ -1,0 +1,15 @@
+==========================================================================
+               BATCH ACADEMIC PERFORMANCE MASTER REPORT                   
+==========================================================================
+Rank   | Roll No      | Full Name            | Total    | Percent  | Grade  | Status  
+--------------------------------------------------------------------------
+1      | 2310990001   | Aarav Sharma         | 459.0    |  91.80% | A+     | PASSED  
+2      | 2310990005   | Kabir Verma          | 450.0    |  90.00% | A+     | PASSED  
+3      | 2310990002   | Diya Patel           | 436.0    |  87.20% | A      | PASSED  
+4      | 2310990008   | Sneha Kapoor         | 419.0    |  83.80% | A      | PASSED  
+5      | 2310990003   | Rohan Gupta          | 389.0    |  77.80% | B+     | PASSED  
+6      | 2310990004   | Ananya Singh         | 336.0    |  67.20% | B      | PASSED  
+7      | 2310990006   | Isha Mehra           | 273.0    |  54.60% | C      | PASSED  
+8      | 2310990007   | Vikram Malhotra      | 212.0    |  42.40% | D      | FAILED  
+==========================================================================
+Report generated successfully by Background Worker Thread.

@@ -1,0 +1,9 @@
+Rank,RollNumber,FullName,Email,Phone,Course,Semester,Section,TotalMarks,OverallPercentage,Grade,AttendancePercentage,Status
+1,"2310990001","Aarav Sharma","aarav.sharma@chitkara.edu.in","9876543210","B.E. CSE",3,"CSE-A",459.00,91.80,"A+",95.00,"PASSED"
+2,"2310990005","Kabir Verma","kabir.verma@chitkara.edu.in","9876543214","B.E. CSE",3,"CSE-C",450.00,90.00,"A+",96.67,"PASSED"
+3,"2310990002","Diya Patel","diya.patel@chitkara.edu.in","9876543211","B.E. CSE",3,"CSE-A",436.00,87.20,"A",90.00,"PASSED"
+4,"2310990008","Sneha Kapoor","sneha.k@chitkara.edu.in","9876543217","B.E. CSE",3,"CSE-B",419.00,83.80,"A",86.67,"PASSED"
+5,"2310990003","Rohan Gupta","rohan.gupta@chitkara.edu.in","9876543212","B.E. CSE",3,"CSE-B",389.00,77.80,"B+",80.00,"PASSED"
+6,"2310990004","Ananya Singh","ananya.singh@chitkara.edu.in","9876543213","B.E. CSE",3,"CSE-B",336.00,67.20,"B",75.00,"PASSED"
+7,"2310990006","Isha Mehra","isha.mehra@chitkara.edu.in","9876543215","B.E. CSE",3,"CSE-C",273.00,54.60,"C",68.33,"PASSED"
+8,"2310990007","Vikram Malhotra","vikram.m@chitkara.edu.in","9876543216","B.E. CSE",3,"CSE-A",212.00,42.40,"D",60.00,"FAILED"

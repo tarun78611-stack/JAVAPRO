@@ -1,0 +1,21 @@
+==========================================================================
+                       OFFICIAL ACADEMIC REPORT CARD                      
+==========================================================================
+ Roll Number : 2310990008           | Full Name : Sneha Kapoor
+ Course      : B.E. CSE             | Semester  : 3 (CSE-B)
+ Email       : sneha.k@chitkara.edu.in | Phone     : 9876543217
+--------------------------------------------------------------------------
+Code         | Subject Name                 | Max      | Scored   | Grade  | Status  
+--------------------------------------------------------------------------
+25CSE0201    | Data Structures & Algorithms | 100.0    | 86.00    | A      | PASS    
+25CSE0202    | Programming in Java          | 100.0    | 84.00    | A      | PASS    
+25CSE0203    | Database Management Systems  | 100.0    | 81.00    | A      | PASS    
+25CSE0204    | Operating Systems            | 100.0    | 83.00    | A      | PASS    
+25CSE0205    | Computer Networks            | 100.0    | 85.00    | A      | PASS    
+--------------------------------------------------------------------------
+ Total Marks Scored : 419.00 / 500.00
+ Overall Percentage : 83.80%
+ Overall Grade      : A (Excellent)
+ Attendance         : 52/60 (86.67%)
+ Class Rank         : #0
+==========================================================================
